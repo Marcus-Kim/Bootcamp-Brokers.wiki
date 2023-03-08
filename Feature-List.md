@@ -1,5 +1,3 @@
-# Feature List
-
 - **Stocks**
   - Fetch stock data using an external API
 
