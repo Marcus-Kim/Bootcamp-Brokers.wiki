@@ -61,3 +61,5 @@
   - The bot will be from the OpenAI API.
   - I would like to be able to get all of my current messages from `/user/:userId/messages`
   - I would like to be able to get a specific message at `/user/:userId/messages/:messageId`
+  - I would like to be able to see a button on the bottom right corner of the screen when navigating any page on the website.
+  - I would like to be able to get advice and guidance about the website from talking to the bot.
