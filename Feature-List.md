@@ -21,3 +21,10 @@
     - Stock ticker
     - Number of shares bought/sold
     - Date of the transaction
+
+- **Messages**
+  - The user will be able to interact with a support bot.
+    - The support bot will be able to guide users on the features of the website.
+    - The bot will have a personality that mirrors that of an advisor.
+    - The user will be able to click a chat bubble on the bottom right that initiates a new instance of the chat bot.
+    - The bot will be able to reference past messages in the responses.
