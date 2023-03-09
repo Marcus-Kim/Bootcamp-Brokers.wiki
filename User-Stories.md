@@ -23,12 +23,14 @@
 - When I am on the `/` page:
   - I would like to be directed to this page after successful login and signup.
   - As a logged in user, I would like to be able to see my current portfolio value as a main component and my watchlists on my right.
+  - I would like to see the watchlist on the right at all times, even when scrolling up or down
+  - Each watchlist has a dropdown button that shows stock ticker details in colored form.
   - I am able to see a list of the most recent financial news with the ticker and price gain/loss.
   - I am able to search for stocks on a search bar on top.
 
 ### Stocks
 - When I am a specific stock's details page `/stocks/:stockTicker`:
-  - I am able to view a stock's price
+  - I am able to view the company name, price, and a chart as the main display
   - I would like to have the options to purchase and sell a stock
   - I would like to be able to see details about a stock including Key Statistics, Summary, an About section of the stock, the most Recent News, Historical Financial Data, and Stock Price data.
   - I would like to have the ability to add the ticker to my watchlist on this page.
@@ -42,10 +44,17 @@
   - I can see the market capitalization of the stock.
 
 ### Portfolio
-- I am able to navigate to my portfolio through the route `/user/:userId/profile`:
+- I am able to navigate to my portfolio through the route `/profile`:
   - I would like to see my account balance displayed clearly and in an easily visible position.
   - I would like to see my profit/loss statement in a colored format.
   - I can see details of my shares, account balance history, and brokerage holdings.
+
+### Transactions
+- @stock details page history page
+- I would like to see my transaction history in two places:
+  - On a stock details page, I would like to see any of my transactions involving that stock at the bottom of the page
+  - On the route `/profile/history:
+    - I would like to be able to see a list of my transaction history with details including the stock, number of shares involved, and the amount of gain/loss.
 
 ### Messaging [Bonus]
 - I would like to be able to message a support bot that has a personality that fits the concept of BootcampBrokers.
