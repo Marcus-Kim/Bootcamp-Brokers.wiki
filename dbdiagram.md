@@ -1,0 +1,1 @@
+![dbdiagram](https://github.com/Marcus-Kim/Bootcamp-Brokers/blob/main/dbdiagram.png)
