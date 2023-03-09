@@ -1,5 +1,7 @@
 - **Stocks**
   - Fetch stock data using an external API
+  - Display stock data in a graph
+  - Display financial news related to each stock
 
 - **Portfolio**
   - Users can add or remove stocks from their portfolio.
